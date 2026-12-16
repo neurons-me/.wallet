@@ -12,7 +12,7 @@ import {
 } from 'ethers';
 
 /**
- * Ethereum-like wallet handler (EVM chains: ETH, BNB, Goerli, etc.).
+ * Ethereum-like wallet handler (EVM chains: ETH, BNB, Sepolia, etc.).
  * 
  * Design:
  * - Stateless by default: if no key/mnemonic is provided, a new random wallet is created in-memory.

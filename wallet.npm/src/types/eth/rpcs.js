@@ -10,9 +10,9 @@ export const RPCS = {
     "https://mainnet.infura.io/v3/{INFURA_KEY}",
     "https://eth-mainnet.g.alchemy.com/v2/{ALCHEMY_KEY}",
   ],
-  goerli: [
-    "https://rpc.ankr.com/eth_goerli",
-    "https://goerli.infura.io/v3/{INFURA_KEY}",
+  sepolia: [
+    "https://ethereum-sepolia.publicnode.com",
+    "https://sepolia.infura.io/v3/{INFURA_KEY}",
   ],
   bnb: [
     "https://bsc-dataseed.binance.org/",

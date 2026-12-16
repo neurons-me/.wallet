@@ -1,11 +1,23 @@
 {
   "name": "this.wallet",
-  "version": "1.0.57",
+  "version": "1.0.58",
   "description": "This.wallet for this.me.",
   "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./eth": "./src/types/eth/index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "src/wallet.js",
+    "src/types",
+    "README.md",
+    "LICENSE"
+  ],
   "scripts": {
     "start": "node index.js",
-    "test": "test"
+    "test": "node --test tests/*.test.mjs"
   },
   "keywords": [
     "crypto",

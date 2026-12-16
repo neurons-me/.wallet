@@ -29,4 +29,4 @@ All handler methods (see [Ethereum Handler](./Ethereum-Handler.html)) are also a
 
 ## Browser
 
-When loaded in a browser, the module creates `window.wallet` (an Ethereum wallet) and `wallet.help()` prints the available methods.
+Importing the module has no side effects. For a browser console helper, call `exposeDevWallet()`: it creates an Ethereum wallet as `window.wallet`, and `wallet.help()` prints the available methods.

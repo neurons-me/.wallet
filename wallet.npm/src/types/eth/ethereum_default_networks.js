@@ -1,4 +1,4 @@
-// src/types/networks/ethereum_default_networks.js
+// src/types/eth/ethereum_default_networks.js
 // by suiGn - neurons.me
 
 export const defaultNetworks = {
@@ -24,15 +24,17 @@ export const defaultNetworks = {
     rpcUrl: 'https://data-seed-prebsc-1-s1.binance.org:8545/',
     explorer: 'https://testnet.bscscan.com',
     symbol: 'tBNB',
-    requiresApiKey: false
+    requiresApiKey: false,
+    testnet: true
   },
-  goerli: {
-    chainId: 5,
-    name: 'Goerli Testnet',
-    rpcUrl: 'https://rpc.ankr.com/eth_goerli',
-    explorer: 'https://goerli.etherscan.io',
-    symbol: 'GoerliETH',
-    requiresApiKey: false
+  sepolia: {
+    chainId: 11155111,
+    name: 'Sepolia Testnet',
+    rpcUrl: 'https://ethereum-sepolia.publicnode.com',
+    explorer: 'https://sepolia.etherscan.io',
+    symbol: 'SepoliaETH',
+    requiresApiKey: false,
+    testnet: true
   },
   infuraMainnet: {
     chainId: 1,
@@ -53,3 +55,6 @@ export const defaultNetworks = {
     provider: 'alchemy'
   }
 };
+
+/** The default testnet (Goerli is shut down upstream; Sepolia replaces it). */
+export const DEFAULT_TESTNET = 'sepolia';

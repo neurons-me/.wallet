@@ -97,12 +97,18 @@ const _printWalletHelp = (w) => {
   );
 };
 
-// Expose a default instance for DX in the browser (optional)
-if (typeof window !== "undefined") {
-  const instance = new Wallet({ type: "ethereum" });
-  window.wallet = instance;
+/**
+ * Dev helper, explicit: creates an Ethereum wallet and sets it as window.wallet (or target.wallet), with wallet.help().
+ * Importing this module never does this by itself (no random key is created on import).
+ * @param {object} [options] - Wallet options, default { type: 'ethereum' }
+ * @param {object} [target=globalThis]
+ * @returns {Wallet}
+ */
+export function exposeDevWallet(options = { type: 'ethereum' }, target = globalThis) {
+  const instance = new Wallet(options);
   instance.help = () => _printWalletHelp(instance);
-  console.log(".wallet loaded. Tip: type `wallet.help()` to see available methods.");
+  target.wallet = instance;
+  return instance;
 }
 
 export default Wallet;

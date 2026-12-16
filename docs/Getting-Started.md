@@ -21,7 +21,7 @@ const wallet = new Wallet({ type: 'ethereum' });
 
 console.log(wallet.address);
 console.log(wallet.getTypeInfo().availableNetworks);
-// ['mainnet', 'bnb', 'bnbTestnet', 'goerli', 'infuraMainnet', 'alchemyMainnet']
+// ['mainnet', 'bnb', 'bnbTestnet', 'sepolia', 'infuraMainnet', 'alchemyMainnet']
 
 wallet.setNetwork('mainnet');          // required before any network call
 const balance = await wallet.getBalance(); // decimal string, e.g. "0.0"
