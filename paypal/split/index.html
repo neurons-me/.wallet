@@ -33,11 +33,13 @@
     document.documentElement.classList.add("gui-boot");
   </script>
   <!-- No icon font: every icon is inline SVG; hide any icon-font span so its name never shows as text. -->
-  <style>.material-symbols-rounded,.material-symbols-outlined,.material-icons{display:none!important} body{margin:0} .gui-boot #static-landing{display:none}</style>
+  <style> body{margin:0} .gui-boot #static-landing{display:none}</style>
   <!-- Pinned dependencies (jsDelivr, exact versions, Subresource Integrity). -->
   <script src="https://cdn.jsdelivr.net/npm/react@18.3.1/umd/react.production.min.js" integrity="sha384-DGyLxAyjq0f9SPpVevD6IgztCFlnMF6oW/XQGmfe+IsZ8TqEiDrcHkMLKI6fiB/Z" crossorigin="anonymous"></script>
   <script src="https://cdn.jsdelivr.net/npm/react-dom@18.3.1/umd/react-dom.production.min.js" integrity="sha384-gTGxhz21lVGYNMcdJOyq01Edg0jhn/c22nsx0kyqP0TxaV5WVdsSH1fSDUf5YJj1" crossorigin="anonymous"></script>
-  <script src="https://cdn.jsdelivr.net/npm/this.gui@4.2.1/dist/this.gui.umd.js" integrity="sha384-hMM5lKGHIJVSKMQgLKFJCTZNMwCQ7XHWcMHCiiTwDFzA0a2q4p0crD/NyA9Pg7wb" crossorigin="anonymous"></script>
+  <!-- .GUI's icons (Material Symbols Rounded): the font its own components draw with (Cleaker's panel: close, QR settings) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/this.gui@4.5.8/dist/material-symbols.css" integrity="sha384-dvUfVVY6nb2ef6F+dRTsSozZpefoOvMox4Ay4fQP86bSU+6yHovoYYKaRtwS+mca" crossorigin="anonymous" />
+  <script src="https://cdn.jsdelivr.net/npm/this.gui@4.5.8/dist/this.gui.umd.js" integrity="sha384-TG6AholXx6oQsLDp6UxwSTwNA/8qCaoqwfuuEK7jQUIeVeBtr0SUmZ8HUeFOEfwF" crossorigin="anonymous"></script>
   <!-- The split model: a .me kernel (this.me@4.2.1, UMD global Me) and the rules in /.wallet/assets/split/split-me.js (window.SplitMe). -->
   <script src="https://cdn.jsdelivr.net/npm/this.me@4.2.1/dist/me.umd.js" integrity="sha384-ElnWCZOb324gqFJ2M/Fxy4CZ6Si131WIbR54iYomzEbTloUDLfBzZ05qi1nZ7+4G" crossorigin="anonymous"></script>
   <script src="/.wallet/assets/split/split-me.js?v=2"></script>
@@ -104,6 +106,6 @@
   </main>
 </div>
 <div id="root"></div>
-<script src="/.wallet/assets/wallet-gui.js?v=8" onerror="document.documentElement.classList.remove('gui-boot')"></script>
+<script src="/.wallet/assets/wallet-gui.js?v=12" onerror="document.documentElement.classList.remove('gui-boot')"></script>
 </body>
 </html>
